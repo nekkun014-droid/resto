@@ -1,3 +1,6 @@
+
+
+
 -- Database: restoran
 CREATE DATABASE IF NOT EXISTS restoran;
 USE restoran;
